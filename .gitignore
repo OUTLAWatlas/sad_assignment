@@ -1,2 +1,56 @@
-*.exe
-*.pdf
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.lock
+pubspec.lock
+
+# Build directories
+build/
+.gradle/
+.android/
+.ios/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+*.log
+
+# Generated files
+.g.dart files
+.freezed.dart files
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Web
+web/canvaskit/
+
+# Linux, macOS, Windows build outputs
+linux/flutter/ephemeral/
+macos/Flutter/Flutter-Release.xcconfig
+windows/flutter/ephemeral/
+
+# Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
